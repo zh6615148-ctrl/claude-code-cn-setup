@@ -1,6 +1,11 @@
 # Claude Code 国产模型一键配置（claude-code-cn-setup）
 
-把**官方 Claude Code（CLI）**接到国内官方提供的 Anthropic 兼容端点（DeepSeek / 智谱 GLM / Kimi / MiniMax / 阿里云百炼 / 火山方舟 Coding Plan / 自定义）。
+[![license](https://img.shields.io/badge/license-MIT-green.svg)](./LICENSE)
+[![platform](https://img.shields.io/badge/platform-Windows%20%7C%20PowerShell%205.1%2B-blue.svg)](#)
+[![dependencies](https://img.shields.io/badge/dependencies-none-brightgreen.svg)](#)
+
+把**官方 Claude Code（CLI）**接到国内官方提供的 Anthropic 兼容端点（DeepSeek / 智谱 GLM / Kimi / MiniMax / 阿里云百炼通义千问 / 火山方舟 Coding Plan / 自定义）。
+关键词：Claude Code 配置、DeepSeek Anthropic 接口、Kimi K3、GLM、Qwen、MiniMax、Windows 一键脚本、settings.json、环境变量、免登录。
 
 双击运行 → 选厂商 → 粘贴 API Key → 自动测连通性 → 自动写配置（先备份、可一键恢复）。不装任何第三方软件，不改系统设置，只改 Claude Code 自己的两个配置文件。
 
@@ -14,6 +19,26 @@
 3. 双击 `run.bat`（或在 PowerShell 里运行 `setup.ps1`）
 4. 按向导：选编号 → 回车用默认端点 → 模型名（回车用默认）→ 粘贴 Key → 看连通性测试 → 写入
 5. 重开终端，运行 `claude`，输入 `/status` 确认生效
+
+## 运行效果（示例）
+
+```text
+== 配置：DeepSeek ==
+  Base URL : https://api.deepseek.com/anthropic
+  模型     : deepseek-flash
+  API Key  : sk-2****e1be
+
+== 连通性测试 ==
+  连通成功 ✔  ({"id":"…","type":"message","role":"assistant","model":"deepseek-flash","content":[…)
+
+== 写入配置 ==
+  ✔ C:\Users\<你的用户名>\.claude\settings.json
+    （原文件已备份：settings.json.bak-20261231-093840）
+  ✔ C:\Users\<你的用户名>\.claude.json（hasCompletedOnboarding = true）
+
+== 完成 ==
+下一步：重开一个终端运行  claude  ，进去后输入 /status 能看到 ANTHROPIC_BASE_URL 就是你刚配的地址。
+```
 
 ## 预设厂商（截至 2026-12-30，以官方文档为准）
 
